@@ -5,18 +5,18 @@
 Free proxy lists, checked regularly. Only proxies that passed their latest check are published.
 
 - Total Proxies: `2192`
-- Average Proxy Latency: `2.183s`
-- Countries: `106`
-- Last Updated: `Fri Dec  4 13:21:04 UTC 2026`
+- Average Proxy Latency: `2.199s`
+- Countries: `104`
+- Last Updated: `Fri Dec  4 13:27:52 UTC 2026`
 
 ## By protocol
 
 | Protocol | Proxies | Avg latency | List |
 | -------- | ------: | ----------: | ---- |
-| http | 428 | 3.971s | [http.txt](http.txt) |
-| https | 1393 | 1.391s | [https.txt](https.txt) |
-| socks4 | 137 | 2.521s | [socks4.txt](socks4.txt) |
-| socks5 | 234 | 3.43s | [socks5.txt](socks5.txt) |
+| http | 459 | 3.961s | [http.txt](http.txt) |
+| https | 1393 | 1.386s | [https.txt](https.txt) |
+| socks4 | 134 | 2.504s | [socks4.txt](socks4.txt) |
+| socks5 | 206 | 3.574s | [socks5.txt](socks5.txt) |
 
 [all.csv](all.csv) has every proxy with its country, average latency in ms, success rate (%) and number of checks, so you can filter for fast or stable ones.
 
@@ -24,16 +24,16 @@ Free proxy lists, checked regularly. Only proxies that passed their latest check
 
 | Country | Proxies |
 | ------- | ------: |
-| US | 458 |
-| NL | 223 |
-| ID | 129 |
-| DE | 99 |
-| FR | 80 |
-| CA | 78 |
-| IN | 63 |
-| GB | 52 |
-| RO | 52 |
-| SG | 49 |
+| US | 451 |
+| NL | 198 |
+| ID | 148 |
+| DE | 105 |
+| CA | 80 |
+| FR | 79 |
+| IN | 65 |
+| CN | 55 |
+| GB | 54 |
+| RO | 53 |
 
 > If you like this project, please star it on GitHub to show your support! 🌟
 >
