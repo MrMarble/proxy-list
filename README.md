@@ -1,22 +1,22 @@
 # Proxy List
 
-![Proxy List](https://img.shields.io/badge/Proxy%20List-1740-blue)
+![Proxy List](https://img.shields.io/badge/Proxy%20List-1790-blue)
 
 Free proxy lists, checked regularly. Only proxies that passed their latest check are published.
 
-- Total Proxies: `1740`
-- Average Proxy Latency: `1.73s`
-- Countries: `103`
-- Last Updated: `Wed Dec  9 18:28:16 UTC 2026`
+- Total Proxies: `1790`
+- Average Proxy Latency: `1.781s`
+- Countries: `100`
+- Last Updated: `Wed Dec  9 20:01:10 UTC 2026`
 
 ## By protocol
 
 | Protocol | Proxies | Avg latency | List |
 | -------- | ------: | ----------: | ---- |
-| http | 168 | 3.928s | [http.txt](http.txt) |
-| https | 1411 | 1.356s | [https.txt](https.txt) |
-| socks4 | 99 | 2.316s | [socks4.txt](socks4.txt) |
-| socks5 | 62 | 3.357s | [socks5.txt](socks5.txt) |
+| http | 198 | 4.048s | [http.txt](http.txt) |
+| https | 1435 | 1.371s | [https.txt](https.txt) |
+| socks4 | 102 | 2.452s | [socks4.txt](socks4.txt) |
+| socks5 | 55 | 3.075s | [socks5.txt](socks5.txt) |
 
 [all.csv](all.csv) has every proxy with its country, average latency in ms, success rate (%) and number of checks, so you can filter for fast or stable ones.
 
@@ -24,16 +24,16 @@ Free proxy lists, checked regularly. Only proxies that passed their latest check
 
 | Country | Proxies |
 | ------- | ------: |
-| US | 482 |
-| DE | 81 |
-| CA | 79 |
-| NL | 76 |
-| ID | 67 |
+| US | 499 |
+| CA | 83 |
+| DE | 83 |
+| ID | 77 |
+| NL | 75 |
 | FR | 66 |
-| IN | 60 |
+| IN | 61 |
 | RO | 53 |
-| GB | 50 |
-| SG | 41 |
+| GB | 52 |
+| SG | 42 |
 
 > If you like this project, please star it on GitHub to show your support! 🌟
 >
