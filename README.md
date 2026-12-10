@@ -38,3 +38,4 @@ Free proxy lists, checked regularly. Only proxies that passed their latest check
 > If you like this project, please star it on GitHub to show your support! 🌟
 >
 > That will keep me motivated to work on this project in my free time.
+http://66.252.54.34:80
